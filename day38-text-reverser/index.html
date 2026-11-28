@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Reverser</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🔄 Text Reverser</h1>
+    <p class="subtitle">Reverse your text in different ways.</p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Type something here..."
+    ></textarea>
+
+    <div class="buttons">
+      <button id="reverseTextBtn">Reverse Text</button>
+      <button id="reverseWordsBtn">Reverse Word Order</button>
+      <button id="clearBtn">Clear Text</button>
+    </div>
+
+    <section class="output-section">
+      <h2>Converted Text</h2>
+      <div id="output">Your reversed text will appear here.</div>
+      <button id="copyBtn">Copy Result</button>
+    </section>
+
+    <p id="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
