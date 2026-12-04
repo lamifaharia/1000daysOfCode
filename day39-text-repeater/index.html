@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Repeater</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🔁 Text Repeater</h1>
+    <p class="subtitle">Repeat your text as many times as you want.</p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="5"
+      placeholder="Type something here..."
+    ></textarea>
+
+    <label for="repeatCount">Number of Repetitions</label>
+    <input
+      type="number"
+      id="repeatCount"
+      min="1"
+      max="100"
+      value="3"
+    />
+
+    <div class="buttons">
+      <button id="repeatBtn">Repeat Text</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <section class="output-section">
+      <h2>Repeated Text</h2>
+      <div id="output">Your repeated text will appear here.</div>
+      <button id="copyBtn">Copy Result</button>
+    </section>
+
+    <p id="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
