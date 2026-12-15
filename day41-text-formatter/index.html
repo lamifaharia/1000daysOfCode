@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Text Formatter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>📝 Text Formatter</h1>
+    <p class="subtitle">
+      Format your text with different styles.
+    </p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Write or paste your text here..."
+    ></textarea>
+
+    <div class="buttons">
+      <button id="uppercaseBtn">UPPERCASE</button>
+      <button id="lowercaseBtn">lowercase</button>
+      <button id="titleCaseBtn">Title Case</button>
+      <button id="sentenceCaseBtn">Sentence Case</button>
+      <button id="capitalizeBtn">Capitalize Words</button>
+    </div>
+
+    <section class="output-section">
+      <h2>Formatted Text</h2>
+      <div id="output">Your formatted text will appear here.</div>
+
+      <div class="output-buttons">
+        <button id="copyBtn">Copy Result</button>
+        <button id="clearBtn">Clear Text</button>
+      </div>
+    </section>
+
+    <p id="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
