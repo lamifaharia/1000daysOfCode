@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Whitespace Remover</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🧹 Whitespace Remover</h1>
+    <p class="subtitle">
+      Clean unnecessary spaces and format your text.
+    </p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Paste your text here..."
+    ></textarea>
+
+    <div class="buttons">
+      <button id="trimBtn">Remove Extra Spaces</button>
+      <button id="removeAllBtn">Remove All Spaces</button>
+      <button id="removeLineBtn">Remove Extra Line Breaks</button>
+      <button id="clearBtn">Clear Text</button>
+    </div>
+
+    <section class="output-section">
+      <h2>Cleaned Text</h2>
+      <div id="output">Your cleaned text will appear here.</div>
+      <button id="copyBtn">Copy Result</button>
+    </section>
+
+    <p id="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
