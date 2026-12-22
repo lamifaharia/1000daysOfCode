@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duplicate Word Remover</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🧹 Duplicate Word Remover</h1>
+    <p class="subtitle">
+      Remove repeated words from your text easily.
+    </p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Type or paste your text here..."
+    ></textarea>
+
+    <div class="options">
+      <label for="caseSensitive">
+        <input type="checkbox" id="caseSensitive" />
+        Case-sensitive matching
+      </label>
+    </div>
+
+    <div class="buttons">
+      <button id="removeDuplicatesBtn">Remove Duplicates</button>
+      <button id="clearBtn">Clear Text</button>
+    </div>
+
+    <section class="output-section">
+      <h2>Cleaned Text</h2>
+      <div id="output">Your cleaned text will appear here.</div>
+      <button id="copyBtn">Copy Result</button>
+    </section>
+
+    <p id="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
