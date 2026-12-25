@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Frequency Counter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>📊 Word Frequency Counter</h1>
+    <p>Find out how often each word appears in your text.</p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Write or paste your text here..."
+    ></textarea>
+
+    <div class="buttons">
+      <button id="countBtn">Count Words</button>
+      <button id="clearBtn">Clear Text</button>
+    </div>
+
+    <section class="results">
+      <h2>Word Frequency Results</h2>
+
+      <div class="result-header">
+        <span>Word</span>
+        <span>Frequency</span>
+      </div>
+
+      <div id="output">
+        <p class="placeholder">Your results will appear here.</p>
+      </div>
+
+      <p id="message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
