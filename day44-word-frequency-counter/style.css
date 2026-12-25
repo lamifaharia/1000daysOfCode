@@ -1,0 +1,156 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  color: #222;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.container > p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  resize: vertical;
+  outline: none;
+  font-family: inherit;
+}
+
+textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #6366f1;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+#clearBtn {
+  background: #e5e7eb;
+  color: #333;
+}
+
+#clearBtn:hover {
+  background: #d1d5db;
+}
+
+.results {
+  margin-top: 30px;
+}
+
+.results h2 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.result-header,
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+}
+
+.result-header {
+  background: #eef0ff;
+  font-weight: 700;
+  border-radius: 8px 8px 0 0;
+}
+
+.result-row {
+  border-bottom: 1px solid #eee;
+}
+
+.result-row:nth-child(even) {
+  background: #fafafa;
+}
+
+.result-row span:last-child {
+  font-weight: 700;
+  color: #6366f1;
+}
+
+.placeholder {
+  text-align: center;
+  color: #999;
+  padding: 20px 10px;
+}
+
+#message {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #dc2626;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+}
