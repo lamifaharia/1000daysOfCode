@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Cloud Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>☁️ Word Cloud Generator</h1>
+    <p>Turn your text into a visual word cloud!</p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Write or paste your text here..."
+    ></textarea>
+
+    <div class="buttons">
+      <button id="generateBtn">Generate Word Cloud</button>
+      <button id="clearBtn">Clear</button>
+    </div>
+
+    <section class="cloud-section">
+      <h2>Your Word Cloud</h2>
+
+      <div id="wordCloud" class="word-cloud">
+        <p class="placeholder">
+          Your word cloud will appear here.
+        </p>
+      </div>
+
+      <p id="message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
