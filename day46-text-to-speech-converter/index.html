@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text-to-Speech Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>🔊 Text-to-Speech Converter</h1>
+    <p>Convert your written text into spoken words.</p>
+
+    <label for="textInput">Enter Your Text</label>
+    <textarea
+      id="textInput"
+      rows="7"
+      placeholder="Type something you want to hear..."
+    ></textarea>
+
+    <label for="voiceSelect">Choose a Voice</label>
+    <select id="voiceSelect">
+      <option value="">Default Voice</option>
+    </select>
+
+    <div class="settings">
+      <div class="setting">
+        <label for="rate">Speaking Rate</label>
+        <input
+          type="range"
+          id="rate"
+          min="0.5"
+          max="2"
+          step="0.1"
+          value="1"
+        >
+        <span id="rateValue">1.0</span>
+      </div>
+
+      <div class="setting">
+        <label for="pitch">Pitch</label>
+        <input
+          type="range"
+          id="pitch"
+          min="0"
+          max="2"
+          step="0.1"
+          value="1"
+        >
+        <span id="pitchValue">1.0</span>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="speakBtn">▶ Speak</button>
+      <button id="pauseBtn">⏸ Pause</button>
+      <button id="resumeBtn">▶ Resume</button>
+      <button id="stopBtn">⏹ Stop</button>
+    </div>
+
+    <p id="message" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
